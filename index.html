@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informação vs Conhecimento - Aprende a Diferença</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegação fixa -->
+    <nav class="nav-bar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <h2>Info vs Conhecimento</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#conceitos" class="nav-link">Conceitos</a></li>
+                    <li><a href="#atividades" class="nav-link">Atividades</a></li>
+                    <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                    <li><a href="#recursos" class="nav-link">Recursos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Início -->
+    <section id="inicio" class="section section--hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Informação vs Conhecimento</h1>
+                <p class="hero-subtitle">Descobre a diferença entre ter informação e possuir verdadeiro conhecimento</p>
+                <div class="hero-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🧠</div>
+                        <h3>Aprende</h3>
+                        <p>Conceitos claros e definições práticas</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Pratica</h3>
+                        <p>Atividades interativas e desafiadoras</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Testa</h3>
+                        <p>Quiz para validares o que aprendeste</p>
+                    </div>
+                </div>
+                <button class="btn btn--primary btn--lg" onclick="navegarPara('conceitos')">
+                    Começar a Aprender
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Conceitos -->
+    <section id="conceitos" class="section">
+        <div class="container">
+            <h2 class="section-title">Conceitos Fundamentais</h2>
+            
+            <div class="concepts-grid">
+                <div class="concept-card card">
+                    <div class="card__body">
+                        <div class="concept-header">
+                            <div class="concept-icon info-icon">ℹ️</div>
+                            <h3>Informação</h3>
+                        </div>
+                        <p class="concept-definition">Dados organizados e contextualizados que têm significado</p>
+                        
+                        <h4>Características:</h4>
+                        <ul class="concept-list">
+                            <li>Factos isolados</li>
+                            <li>Dados brutos organizados</li>
+                            <li>Facilmente transmitida</li>
+                            <li>Pode ser memorizada</li>
+                            <li>Responde ao 'o quê', 'quando', 'onde'</li>
+                        </ul>
+                        
+                        <h4>Exemplos:</h4>
+                        <ul class="example-list">
+                            <li>Lisboa é a capital de Portugal</li>
+                            <li>A água ferve a 100°C</li>
+                            <li>Shakespeare nasceu em 1564</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="concept-card card">
+                    <div class="card__body">
+                        <div class="concept-header">
+                            <div class="concept-icon knowledge-icon">🧠</div>
+                            <h3>Conhecimento</h3>
+                        </div>
+                        <p class="concept-definition">Informação processada, compreendida e aplicada através da experiência e reflexão</p>
+                        
+                        <h4>Características:</h4>
+                        <ul class="concept-list">
+                            <li>Compreensão aprofundada</li>
+                            <li>Resultado da aplicação prática</li>
+                            <li>Requer tempo e experiência</li>
+                            <li>Permite tomar decisões</li>
+                            <li>Responde ao 'porquê' e 'como'</li>
+                        </ul>
+                        
+                        <h4>Exemplos:</h4>
+                        <ul class="example-list">
+                            <li>Compreender porque Lisboa foi escolhida como capital</li>
+                            <li>Saber aplicar o ponto de ebulição na cozinha</li>
+                            <li>Relacionar a obra de Shakespeare com o seu contexto histórico</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="analogies-section">
+                <h3>Analogias para Compreender Melhor</h3>
+                <div class="analogies-grid">
+                    <div class="analogy-card card">
+                        <div class="card__body">
+                            <h4>📖 Receita de Bolo</h4>
+                            <div class="analogy-content">
+                                <div class="analogy-part">
+                                    <strong>Informação:</strong> Lista de ingredientes e instruções
+                                </div>
+                                <div class="analogy-part">
+                                    <strong>Conhecimento:</strong> Saber cozinhar o bolo, adaptar a receita, resolver problemas
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="analogy-card card">
+                        <div class="card__body">
+                            <h4>🗺️ Mapa vs Navegação</h4>
+                            <div class="analogy-content">
+                                <div class="analogy-part">
+                                    <strong>Informação:</strong> Mapa com ruas e pontos de referência
+                                </div>
+                                <div class="analogy-part">
+                                    <strong>Conhecimento:</strong> Saber navegar, escolher melhores rotas, adaptar-se a imprevistos
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="steps-section">
+                <h3>4 Passos para Transformar Informação em Conhecimento</h3>
+                <div class="steps-container">
+                    <div class="step-card card">
+                        <div class="card__body">
+                            <div class="step-number">1</div>
+                            <h4>Questionar</h4>
+                            <p>Não aceites a informação passivamente. Pergunta 'porquê?' e 'como?'</p>
+                            <div class="step-example">
+                                <strong>Exemplo:</strong> Em vez de memorizar que a água ferve a 100°C, pergunta: Porquê esta temperatura? Como varia com a altitude?
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="step-card card">
+                        <div class="card__body">
+                            <div class="step-number">2</div>
+                            <h4>Relacionar</h4>
+                            <p>Liga novas informações com o que já sabes</p>
+                            <div class="step-example">
+                                <strong>Exemplo:</strong> Relaciona o ponto de ebulição com o que observas ao cozinhar massa ou fazer chá
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="step-card card">
+                        <div class="card__body">
+                            <div class="step-number">3</div>
+                            <h4>Aplicar</h4>
+                            <p>Usa a informação em situações práticas</p>
+                            <div class="step-example">
+                                <strong>Exemplo:</strong> Aplica o conhecimento sobre ebulição ao cozinhar ou explicar fenómenos naturais
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="step-card card">
+                        <div class="card__body">
+                            <div class="step-number">4</div>
+                            <h4>Refletir</h4>
+                            <p>Pensa sobre o que aprendeste e como mudou a tua perspetiva</p>
+                            <div class="step-example">
+                                <strong>Exemplo:</strong> Reflete: Como este conhecimento me ajuda a compreender melhor o mundo?
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Atividades -->
+    <section id="atividades" class="section">
+        <div class="container">
+            <h2 class="section-title">Atividades Práticas</h2>
+            
+            <!-- Atividade de Classificação -->
+            <div class="activity-container card">
+                <div class="card__body">
+                    <h3>Atividade 1: Classifica - Informação ou Conhecimento?</h3>
+                    <p>Arrasta cada item para a categoria correta:</p>
+                    
+                    <div class="classification-game">
+                        <div class="items-container">
+                            <div class="draggable-item" draggable="true" data-type="informacao">
+                                O Tejo é o maior rio de Portugal
+                            </div>
+                            <div class="draggable-item" draggable="true" data-type="conhecimento">
+                                Compreender como os rios influenciam o desenvolvimento das cidades
+                            </div>
+                            <div class="draggable-item" draggable="true" data-type="informacao">
+                                Paris é a capital de França
+                            </div>
+                            <div class="draggable-item" draggable="true" data-type="conhecimento">
+                                Saber orientar-se numa cidade desconhecida
+                            </div>
+                            <div class="draggable-item" draggable="true" data-type="informacao">
+                                H2O é a fórmula química da água
+                            </div>
+                            <div class="draggable-item" draggable="true" data-type="conhecimento">
+                                Compreender o ciclo da água e a sua importância
+                            </div>
+                        </div>
+                        
+                        <div class="drop-zones">
+                            <div class="drop-zone" data-category="informacao">
+                                <h4>📊 Informação</h4>
+                                <p>Arrasta aqui os exemplos de informação</p>
+                            </div>
+                            <div class="drop-zone" data-category="conhecimento">
+                                <h4>🧠 Conhecimento</h4>
+                                <p>Arrasta aqui os exemplos de conhecimento</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-controls">
+                        <button class="btn btn--secondary" onclick="resetClassification()">Reiniciar</button>
+                        <button class="btn btn--primary" onclick="checkClassification()">Verificar Respostas</button>
+                    </div>
+                    
+                    <div id="classification-feedback" class="feedback-container hidden"></div>
+                </div>
+            </div>
+
+            <!-- Atividade de Cenários -->
+            <div class="activity-container card">
+                <div class="card__body">
+                    <h3>Atividade 2: Analisa os Cenários</h3>
+                    <div class="scenario-container">
+                        <div class="scenario-card">
+                            <h4>Cenário 1</h4>
+                            <p class="scenario-text">"O João leu na internet que fazer exercício faz bem à saúde."</p>
+                            <p class="scenario-question">O que seria necessário para transformar isto em conhecimento?</p>
+                            <textarea class="form-control scenario-answer" placeholder="Escreve aqui a tua resposta..."></textarea>
+                            <button class="btn btn--outline show-model-btn" onclick="showModelAnswer(0)">Ver Resposta Modelo</button>
+                            <div class="model-answer hidden">
+                                <strong>Resposta Modelo:</strong> O João precisaria de compreender porquê o exercício faz bem, que tipos de exercício são mais adequados para ele, como incorporar exercício na sua rotina, e experimentar na prática.
+                            </div>
+                        </div>
+                        
+                        <div class="scenario-card">
+                            <h4>Cenário 2</h4>
+                            <p class="scenario-text">"A Maria decorou todas as capitais europeias para um teste."</p>
+                            <p class="scenario-question">Como poderia transformar esta informação em conhecimento útil?</p>
+                            <textarea class="form-control scenario-answer" placeholder="Escreve aqui a tua resposta..."></textarea>
+                            <button class="btn btn--outline show-model-btn" onclick="showModelAnswer(1)">Ver Resposta Modelo</button>
+                            <div class="model-answer hidden">
+                                <strong>Resposta Modelo:</strong> A Maria poderia relacionar as capitais com a geografia, história e cultura dos países, planear viagens, compreender relações políticas e económicas entre países.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Quiz -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <h2 class="section-title">Quiz Interativo</h2>
+            
+            <div class="quiz-container card">
+                <div class="card__body">
+                    <div class="quiz-header">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                            <span class="progress-text">Pergunta <span id="current-question">1</span> de <span id="total-questions">5</span></span>
+                        </div>
+                        <div class="quiz-score">
+                            Pontuação: <span id="score">0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-content">
+                        <div id="question-container"></div>
+                        <div class="quiz-controls">
+                            <button class="btn btn--primary" id="submit-answer" onclick="submitAnswer()">Responder</button>
+                            <button class="btn btn--secondary hidden" id="next-question" onclick="nextQuestion()">Próxima Pergunta</button>
+                        </div>
+                    </div>
+                    
+                    <div id="quiz-results" class="quiz-results hidden">
+                        <h3>Parabéns! Concluíste o Quiz!</h3>
+                        <div class="final-score">
+                            <span class="score-label">Pontuação Final:</span>
+                            <span class="score-value" id="final-score">0</span>
+                            <span class="score-total">de 5</span>
+                        </div>
+                        <button class="btn btn--primary" onclick="restartQuiz()">Repetir Quiz</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Recursos -->
+    <section id="recursos" class="section">
+        <div class="container">
+            <h2 class="section-title">Recursos Adicionais</h2>
+            
+            <div class="resources-grid">
+                <div class="resource-card card">
+                    <div class="card__body">
+                        <h3>💡 Dicas Práticas</h3>
+                        <ul class="resource-list">
+                            <li>Faz sempre perguntas sobre o que aprendes: 'Porquê?' e 'Como?'</li>
+                            <li>Relaciona informações novas com experiências pessoais</li>
+                            <li>Procura aplicar o que aprendes em situações reais</li>
+                            <li>Discute os temas com colegas e professores</li>
+                            <li>Reflete sobre como o novo conhecimento muda a tua perspetiva</li>
+                            <li>Ensina outros - é uma ótima forma de consolidar conhecimento</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="resource-card card">
+                    <div class="card__body">
+                        <h3>🎯 Estratégias de Pensamento Crítico</h3>
+                        <ul class="resource-list">
+                            <li>Questiona fontes de informação</li>
+                            <li>Procura evidências para sustentar afirmações</li>
+                            <li>Considera diferentes pontos de vista</li>
+                            <li>Identifica preconceitos e suposições</li>
+                            <li>Analisa argumentos logicamente</li>
+                            <li>Desenvolve as tuas próprias conclusões baseadas em evidências</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="resource-card card">
+                    <div class="card__body">
+                        <h3>📚 Glossário</h3>
+                        <div class="glossary-terms">
+                            <div class="glossary-term">
+                                <strong>Informação:</strong> Dados organizados e contextualizados que transmitem significado
+                            </div>
+                            <div class="glossary-term">
+                                <strong>Conhecimento:</strong> Informação processada, compreendida e aplicada através da experiência
+                            </div>
+                            <div class="glossary-term">
+                                <strong>Pensamento Crítico:</strong> Capacidade de analisar, avaliar e sintetizar informação de forma objetiva
+                            </div>
+                            <div class="glossary-term">
+                                <strong>Reflexão:</strong> Processo de pensar profundamente sobre experiências e aprendizagens
+                            </div>
+                            <div class="glossary-term">
+                                <strong>Aplicação:</strong> Uso prático de conhecimentos em situações reais
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
